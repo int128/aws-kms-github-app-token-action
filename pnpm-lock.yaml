@@ -189,8 +189,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       '@aws-sdk/client-kms':
-        specifier: 3.1194.0
-        version: 3.1194.0
+        specifier: 3.1197.0
+        version: 3.1197.0
       '@aws-sdk/credential-provider-web-identity':
         specifier: 3.973.2
         version: 3.973.2
@@ -237,8 +237,8 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@aws-sdk/client-kms@3.1194.0':
-    resolution: {integrity: sha512-csUtgTqmhhwRhj6KYEoYHDO0C9HrKwSA0/r4DAZG8moq2uLowyVxK5mzCMyZvH3LJhPEaSP4i6sDRRpHd1p1zg==}
+  '@aws-sdk/client-kms@3.1197.0':
+    resolution: {integrity: sha512-RoE+hB0/1DM2UNiLaBWvE+rTzVnI3YE9PEfhl8/p1m1KDgk8xcmYjeeKWwBP0SfSoS1uFUOmMK7VYEJbMYObbg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -626,7 +626,7 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@aws-sdk/client-kms@3.1194.0':
+  '@aws-sdk/client-kms@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
